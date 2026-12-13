@@ -81,25 +81,12 @@ Meta: segurança **mensurável**, **automatizada** e **amigável ao desenvolvedo
 
 ---
 
-## 🧩 DevSecOps Insights
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hel-isa&show_icons=true&theme=dark&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hel-isa&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hel-isa&theme=github_dark" alt="Profile summary"/>
-</p>
-
----
-
 ### 📈 AppSec Leadership Metrics
 
 | Focus Area | Metric / Outcome |
 |:--|:--|
 | 🔐 **CI/CD Security Controls** | Integrated SAST, SCA, Secrets, IaC scans into reusable GitHub Actions |
-| 🧩 **Framework Development** | Designed AppSec PoV & DevSecOps Paved Road (developer-first adoption) |
+| 🧩 **Framework Development** | Built [security-gate](https://github.com/hel-isa/security-gate) reusable workflows with multi-team rollout docs (developer-first adoption) |
 | 📦 **Supply Chain Integrity** | SBOM generation & policy-gate validation on release |
 | 📊 **Reporting & KPIs** | CSV exports → Power BI dashboards (coverage ↑, MTTR ↓) |
 | 🤝 **Collaboration** | Partnered with Dev/Cloud teams to scale secure-by-default practices |
