@@ -56,10 +56,10 @@ Meta: segurança **mensurável**, **automatizada** e **amigável ao desenvolvedo
 
 | Project | Description (EN / FR) |
 |:--|:--|
-| **[AppSec PoV – 7 Days](https://github.com/hel-isa/appsec-pov-demo)** | Build a **secure CI/CD pipeline** (SAST • SCA • Secrets • IaC • SBOM) in one week / Pipeline sécurisé en 7 jours. |
-| **[DevSecOps Paved Road](https://github.com/hel-isa/devsecops-paved-road)** | Reusable **GitHub Actions templates** for secure-by-default CI/CD / Modèles CI/CD sécurisés réutilisables. |
-| **[ExpoScan](https://github.com/hel-isa/exposcan)** | Chrome/Firefox extension to detect exposed secrets / Extension pour détecter les secrets exposés. |
-| **[Entra App Security Validator](https://github.com/hel-isa/entra-app-security-validator)** | Audit Microsoft Entra apps (secrets • permissions • risques). |
+| **[security-gate](https://github.com/hel-isa/security-gate)** | Reusable **GitHub Actions security gate** (SAST • SCA • SBOM • secrets) with a results dashboard and multi-team rollout docs / Barrière de sécurité CI/CD réutilisable, avec tableau de bord et guide de déploiement multi-équipes. |
+| **[appsec-contextual-triage](https://github.com/hel-isa/appsec-contextual-triage)** | Privacy-first **AppSec triage**: deterministic CI/CD gate + local LLM audit layer, fail-secure by design / Triage AppSec respectueux de la vie privée, LLM local, conception « fail-secure ». |
+| **[appsec-lens-aws](https://github.com/hel-isa/appsec-lens-aws)** | **ASPM-style platform** that normalizes CNAPP, GHAS, Polaris and Sonatype IQ findings into one queryable model / Plateforme ASPM qui unifie les résultats de plusieurs outils de sécurité. |
+| **[docuscope-ai](https://github.com/hel-isa/docuscope-ai)** | Local-first **document intelligence** with PII masking, OCR and classification / Analyse documentaire locale avec masquage des données personnelles. |
 
 ---
 

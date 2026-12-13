@@ -1,6 +1,6 @@
 title: Heloisa — AppSec Lead
 description: AppSec • DevSecOps • Secure SDLC — EN / FR / BR
-theme: jekyll-remote-theme
+theme: minima
 
 # Optional polish
 plugins:
@@ -11,7 +11,7 @@ plugins:
 repository: hel-isa/hel-isa.github.io
 url: https://hel-isa.github.io
 domain: hel-isa.github.io
-baseurl: /hel-isa/
+baseurl: ""
 
 # Site metadata
 author:
