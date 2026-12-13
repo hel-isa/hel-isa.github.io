@@ -14,13 +14,8 @@ domain: hel-isa.github.io
 baseurl: ""
 
 # Site metadata
-author:
-  name: Heloisa Reis
+author: Heloisa Reis
 
-# Social (shown by minima if configured)
-minima:
-  social_links:
-    - platform: github
-      user_url: https://github.com/hel-isa
-    - platform: linkedin
-      user_url: https://www.linkedin.com/in/hel-isa/
+# Social links shown in the minima footer
+github_username: hel-isa
+linkedin_username: hel-isa
